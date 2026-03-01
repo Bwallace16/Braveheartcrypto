@@ -16,6 +16,14 @@ class AssistantAgent:
 
     name: str = "Braveheart Assistant"
 
+    _HELP_TEXT = (
+        "Available commands:\n"
+        "  time               - Show the current local date and time\n"
+        "  summarize: <text>  - Summarize the provided text\n"
+        "  help               - Show this help message\n"
+        "  quit / exit / bye  - Exit the assistant"
+    )
+
     def respond(self, user_input: str) -> str:
         text = user_input.strip()
         if not text:
@@ -24,6 +32,8 @@ class AssistantAgent:
         lower = text.lower()
         if lower in {"quit", "exit", "bye"}:
             return "Goodbye!"
+        if lower in {"help", "?"}:
+            return self._HELP_TEXT
         if "time" in lower:
             return f"Current local time is {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
         if lower.startswith("summarize:"):
@@ -32,8 +42,7 @@ class AssistantAgent:
 
         return (
             f"{self.name}: I heard '{text}'. "
-            "I can tell the current time, summarize short text (use 'summarize: ...'), "
-            "or exit with 'quit'."
+            "Type 'help' to see available commands."
         )
 
     def _summarize(self, text: str) -> str:

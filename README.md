@@ -13,4 +13,5 @@ python assistant_agent.py
 - Get current local time by asking about `time`.
 - Summarize a short paragraph with:
   - `summarize: <your text>`
+- List available commands with `help` or `?`.
 - Exit with `quit`, `exit`, or `bye`.
