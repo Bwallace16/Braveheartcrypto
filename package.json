@@ -1,0 +1,33 @@
+{
+  "name": "braveheartcrypto",
+  "version": "0.1.0",
+  "description": "Crypto intelligence platform powered by RuVector — self-learning vector database with graph intelligence and local AI",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/**/*.test.js",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ruvector": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "crypto",
+    "vector-database",
+    "ai",
+    "ruvector",
+    "embeddings",
+    "graph-intelligence"
+  ],
+  "license": "MIT"
+}
