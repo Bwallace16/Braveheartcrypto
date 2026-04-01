@@ -7,11 +7,15 @@
     "sherlock": "./src/cli.ts"
   },
   "scripts": {
-    "start": "bun src/cli.ts",
-    "dev": "bun --watch src/cli.ts",
+    "start": "bun src/server.ts",
+    "dev": "bun --watch src/server.ts",
+    "cli": "bun src/cli.ts",
     "test": "bun test"
   },
   "devDependencies": {
     "@types/bun": "latest"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
   }
 }
