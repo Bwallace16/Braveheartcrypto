@@ -1,0 +1,17 @@
+{
+  "name": "braveheartcrypto",
+  "version": "1.0.0",
+  "description": "Username search across social networks (Sherlock-powered)",
+  "type": "module",
+  "bin": {
+    "sherlock": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun src/cli.ts",
+    "dev": "bun --watch src/cli.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
